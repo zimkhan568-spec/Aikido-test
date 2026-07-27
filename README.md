@@ -1,4 +1,4 @@
-# Aikido Vuln-Lab
+#  Vuln-Lab
 
 A tiny, intentionally vulnerable Node.js/Express app for benchmarking a source-code
 security scanner (Aikido, Semgrep, Snyk, etc.). It is the *target* you point a scanner
